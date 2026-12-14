@@ -171,3 +171,8 @@ a{color:inherit}
 @media (prefers-color-scheme:dark){.countdown{background:#0D0F11;color:var(--ink)}}
 @media (max-width:560px){.count{padding:3px 8px;font-size:12px}.topbar-in{gap:10px}}
 @media (max-width:420px){.brand{display:none}.tabs a{padding:8px 6px;font-size:13.5px}}
+/* iPhone : un champ en dessous de 16px fait zoomer Safari et décale toute la page. */
+input,select,textarea{font-size:16px!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.app,.view-map,.mapwrap{max-width:100vw;overflow-x:hidden}
+@media (prefers-color-scheme:dark){.total.dark{background:#0D0F11;color:var(--ink);border-color:var(--line)}}
